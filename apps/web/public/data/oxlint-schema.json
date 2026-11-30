@@ -10269,7 +10269,7 @@
     },
     {
         "rule": "no-useless-length-check",
-        "description": "It checks for an unnecessary array length check in a logical expression.",
+        "description": "It checks for an unnecessary array length check in a logical expression or before a for...of loop.",
         "url": "https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-useless-length-check.html",
         "options": {
             "schema": {},
@@ -10693,7 +10693,7 @@
     },
     {
         "rule": "prefer-math-trunc",
-        "description": "Prefers use of Math.trunc() instead of bitwise operations for clarity and more reliable results.",
+        "description": "Prefers use of Math.trunc() instead of bitwise operations or parseInt(String(x), 10) for clarity and more reliable results.",
         "url": "https://oxc.rs/docs/guide/usage/linter/rules/unicorn/prefer-math-trunc.html",
         "options": {
             "schema": {},
