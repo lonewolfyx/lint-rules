@@ -4544,12 +4544,12 @@
             },
             "defaultOptions": [
                 {
-                    "checkConstructors": false,
+                    "checkConstructors": true,
                     "checkDestructured": true,
                     "checkDestructuredRoots": true,
-                    "checkGetters": true,
+                    "checkGetters": false,
                     "checkRestProperty": false,
-                    "checkSetters": true,
+                    "checkSetters": false,
                     "checkTypesPattern": "^(?:[oO]bject|[aA]rray|PlainObject|Generic(?:Object|Array))$",
                     "exemptedBy": [
                         "inheritdoc"
